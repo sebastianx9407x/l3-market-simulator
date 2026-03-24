@@ -1,5 +1,7 @@
 add_executable(replayer
     src/main.cpp
+    src/itch_parser.cpp
+    src/replayer.cpp
 )
 
 target_include_directories(replayer
@@ -7,4 +9,7 @@ target_include_directories(replayer
     ${CMAKE_CURRENT_SOURCE_DIR}/include
 )
 
-target_compile_features(replayer PRIVATE cxx_std_23)
+target_link_libraries(replayer
+    PRIVATE
+    common
+)
