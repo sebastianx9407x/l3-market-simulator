@@ -68,3 +68,8 @@ The replayer feeds real ITCH data into the matching engine to seed the book with
 - **Language:** C++23
 - **Build:** CMake
 - **Data:** NASDAQ ITCH 5.0 (TotalView)
+
+## References
+
+- [NASDAQ ITCH 5.0 Specification](NQTVITCHSpecification.pdf) — message formats and field layouts
+- [SPSC Ring Buffer Implementation](https://www.youtube.com/watch?v=K3P_Lmq6pw0) — lock-free queue design with cached cursor optimization
